@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Sherlock | Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Help Sherlock</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="story">
+            <h2>Case 001: The Missing Diamond</h2>
+
+            <p>
+                A priceless diamond has disappeared from
+                a mansion in London. The doors were locked,
+                and no one saw the thief.
+            </p>
+
+            <p>
+                Sherlock has found 6 mysterious clues,
+                but he needs your help to match them
+                and solve the case.
+            </p>
+
+            <p>Can you find all the matching clues before time runs out?</p>
+
+            <button id="start-btn">Start Investigation</button>
+        </section>
+
+        <section id="game" hidden>
+
+            <h2>Find the Clues</h2>
+
+            <div id="game-info">
+                <p>Time: <span id="timer">00:00</span></p>
+                <p>Matched: <span id="matched">0</span>/6</p>
+                <p>Attempts Left: <span id="attempts">12</span></p>
+            </div>
+
+           
+<div id="game-board">
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+    <button class="card">?</button>
+</div>
+
+            <p id="message">Find all the matching clues!</p>
+
+            <button id="restart-btn">Restart Game</button>
+
+        </section>
+
+        <section id="result" hidden>
+            <h2>Case Solved!</h2>
+
+            <p>
+                Excellent work!
+                You helped Sherlock find the missing diamond 
+            </p>
+
+            <button id="Restart">Restart</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
