@@ -1,0 +1,120 @@
+body {
+    /* I used AI to genarate the background image  */
+   background-image: url("./assets/Backgroundhomepage.png");
+    color:#e8d8bc ;
+    background-position: center;
+    background-size:contain;
+    margin: 0px;
+    /* background-repeat: no-repeat; */
+    
+}
+h1 span {
+    font-family: "Cinzel",serif;
+    font-size: 50px;
+    font-weight:bold;
+    text-align: center;
+    color:#e8d0a6;
+    display: block;
+    
+
+}
+h1{
+    text-align: center;
+    font-family: "Cinzel",serif;
+}
+
+nav  {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px; 
+}
+
+ nav a {
+    color: #e8d8bc;
+    text-decoration: none;
+    font-size: 18px;
+}  
+
+p{
+    font-size: 15px;
+}
+
+main {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+}
+ #welcome, #instructions, #story, #game, #result {
+    background-color: rgba(16, 27, 37, 0.9);
+    border: 1px solid #c6a46b;
+    padding:20px;
+    margin-bottom: 25px;
+    text-align: center;
+     /* font-family: "Oregano",serif;  */
+}
+
+h2 {
+    color: #c6a46b;
+    font-size: 35px;
+}
+
+
+#instructions ul {
+    display:inline-block;
+    text-align: center;
+    line-height: 2;
+}
+
+
+ .start-btn, #start-btn, #restart-btn, #play-again-btn, #Restart {
+    background-color: #752c35;
+    color: #e8d8bc;
+    border: 1px solid #c6a46b;
+    padding: 12px 25px;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.start-btn:hover, #start-btn:hover, #restart-btn:hover, #play-again-btn:hover, #Restart:hover {
+    background-color: #93404b;
+} 
+
+#game-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.card {
+    background-color: #e8d8bc;
+    color: #101b25;
+    border: 2px solid #c6a46b;
+    height: 100px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#message {
+    text-align: center;
+}
+
+
+/* fonts : try them later for p 
+Jim Nightshade 
+Permanent Marker 
+Calligraffitti
+Oregano 
+Just Another Hand 
+*/
