@@ -6,21 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Sherlock</title>
     <link rel="stylesheet" href="style.css">
+     <script src="app.js" defer></script>
    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&family=Oregano:ital@0;1&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&family=Oregano:ital@0;1&display=swap" rel="stylesheet">
+    <video autoplay muted loop id="video">
+<source src="assets\855432-hd_1840_1034_25fps.mp4">
+</video>
 </head>
 <body>
 
+  <div class="content"></div>
     <header>
+
+          </div>
         <h1>
             <span>Help</span> 
            <span>Sherlock</span> 
         </h1>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="#instructions">How to Play</a>
-        </nav>
+        <button class="action-button"id="open-instructions"type="button">How to play</button>
     </header>
 
     <main>
@@ -33,10 +37,10 @@
                 Find the matching clues before time runs out!
             </p>
 
-            <a href="game.html" class="start-btn">Start Game</a>
+            <a href="game.html" class="action-button">Start Game</a>
         </section>
 
-        <section id="instructions">
+        <dialog id="instructions">
             <h2>How to Play</h2>
 
             <ul>
@@ -45,7 +49,9 @@
                 <li>Remember the position of each card.</li>
                 <li>Match all the pairs to solve the case!</li>
             </ul>
-        </section>
+            <button class="action-button"id="close-instructions" type="button">Close instrucations</button>
+        </dialog>
+        </div>
     </main>
 <!-- Dont forget to add sounds  -->
     

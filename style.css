@@ -1,10 +1,27 @@
-body {
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+}
+.content {
+  position: fixed;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: 100%;
+  padding: 20px;
+}
+
+body{
     /* I used AI to genarate the background image  */
    background-image: url("./assets/Backgroundhomepage.png");
     color:#e8d8bc ;
     background-position: center;
     background-size:contain;
     margin: 0px;
+    
     /* background-repeat: no-repeat; */
     
 }
@@ -35,7 +52,14 @@ nav  {
     text-decoration: none;
     font-size: 18px;
 }  
-
+header{
+    position: relative;
+}
+#open-instructions {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
 p{
     font-size: 15px;
 }
@@ -45,7 +69,16 @@ main {
     margin: 0 auto;
     padding: 20px;
 }
- #welcome, #instructions, #story, #game, #result {
+#instructions {
+    background-color: #e8d8bc;
+    color: #101b25;
+    border: 2px solid #c6a46b;
+    width: 80%;
+    max-width: 550px;
+    padding: 30px;
+    text-align: center;
+}
+ #welcome, #story, #game, #result {
     background-color: rgba(16, 27, 37, 0.9);
     border: 1px solid #c6a46b;
     padding:20px;
@@ -54,20 +87,26 @@ main {
      /* font-family: "Oregano",serif;  */
 }
 
+
+#instructions h2 {
+    color: #752c35;
+}
+
 h2 {
     color: #c6a46b;
     font-size: 35px;
 }
 
-
 #instructions ul {
-    display:inline-block;
-    text-align: center;
+    text-align: left;
     line-height: 2;
 }
 
-
- .start-btn, #start-btn, #restart-btn, #play-again-btn, #Restart {
+#instructions::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+/* css background design */
+.action-button {
     background-color: #752c35;
     color: #e8d8bc;
     border: 1px solid #c6a46b;
@@ -79,9 +118,9 @@ h2 {
     margin-top: 15px;
 }
 
-.start-btn:hover, #start-btn:hover, #restart-btn:hover, #play-again-btn:hover, #Restart:hover {
+/* .start-btn:hover, #start-btn:hover, #restart-btn:hover, #play-again-btn:hover, #Restart:hover {
     background-color: #93404b;
-} 
+}  */
 
 #game-info {
     display: flex;
@@ -118,3 +157,5 @@ Calligraffitti
 Oregano 
 Just Another Hand 
 */
+
+/* adding video as background in html  */
