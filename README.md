@@ -1,37 +1,55 @@
-# CASE CLOSED 🕵️
+ # Help Sherlock 
 
 ## Game Description
 
-Case Closed is a memory matching game where players
-act as detectives trying to solve a mystery.
+Help Sherlock is a detective-themed memory card game inspired by the Sherlock TV series.
 
-The game has 12 hidden evidence cards (6 matching pairs).
-Players must find all matching pairs within 15 attempts
-to solve the case.
+The player helps Sherlock solve the case of a missing diamond by finding matching clues.
 
-## How to Play
+The game has 12 cards with 6 matching pairs. The player must find all 6 pairs before the 60-second timer runs out.
 
-1. Click Start Game to begin.
-2. The player will see 12 face-down evidence cards.
-3. Click two cards to reveal their symbols.
-4. If the cards match, they stay face up.
-5. If they do not match, they flip back.
-6. Each two-card guess counts as one attempt.
-7. Find all 6 pairs before running out of attempts.
+## Screenshot
 
-## Win Condition
 
-The player wins by matching all 6 pairs within
-15 attempts.
+![Help Sherlock Gameplay](./assets/game%20page.png)
 
-The message "CASE SOLVED!" will appear.
+## Getting Started
 
-## Loss Condition
+Play the game:
 
-The player loses if all 15 attempts are used
-before finding all 6 pairs.
+### How to Play
 
-The message "CASE UNSOLVED!" will appear.
+1. Click **Start Game** on the homepage.
+2. Read the case story and click **Start Investigation**.
+3. Flip two cards to reveal their clues.
+4. If the cards match, they stay face up and the matched counter increases.
+5. If they don't match, they flip back after one second.
+6. Find all 6 matching pairs before the timer runs out.
+7. Use the **Restart** button to start a new game.
+
+### Win Condition
+
+The player wins by matching all 6 pairs before the timer ends.
+
+The message **"Case Solved!"** appears.
+
+### Loss Condition
+
+The player loses if the timer reaches zero before all 6 pairs are matched.
+
+The message **"Time's Up!"** appears.
+
+## Features
+
+- 12 memory cards with 6 matching pairs
+- Random card shuffling
+- Card flipping and matching logic
+- Matched pairs counter
+- 60 second countdown timer
+- Win and lose messages
+- Restart functionality
+- How to Play instructions
+- Detective-themed design and background music
 
 ## Technologies Used
 
@@ -44,8 +62,20 @@ The message "CASE UNSOLVED!" will appear.
 - [Project Board](https://github.com/users/Sarahyq999/projects/1)
 - [Wireframe](./wireframe.png)
 
-## Sprint 1
+## Attributions
 
-Goal: The player can flip two cards, find matching
-evidence pairs, track remaining attempts, and
-win or lose the game.
+- The detective-themed background image was AI-generated.
+- Google Fonts was used for the Cinzel font:(https://fonts.google.com/specimen/Cinzel)
+- Background music I learned how to add background music using the HTML audio element from [W3Schools](https://www.w3schools.com/html/html5_audio.asp) 
+
+## Challenges
+
+One of the challenges was implementing the matching logic and managing the first and second selected cards.
+
+I learned how to compare the cards after the player selects two cards and how to handle matching and non matching pairs.
+
+## Next Steps
+
+- Add sound effects for matching cards and game results.
+- Improve the design for smaller screens.
+- Add more cases with different clues.

@@ -6,13 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Sherlock | Game</title>
     <link rel="stylesheet" href="style.css">
+    <script src="data.js" defer></script>
     <script src="app.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">    
 </head>
-<body>
+<body class="game-page">
 
-    <audio autoplay="assets/Sharlock.mp3"></audio>
-
+<!-- Play background music automatically and repeat it -->
+ <audio autoplay id ="background-music" src="./assets/Sharlock.mp3" loop></audio>
     <header>
         <h1>Help Sherlock</h1>
 
@@ -51,8 +52,7 @@
             <div id="game-info">
                 <p>Time Left: <span id="timer">0</span> seconds</p>
                 <p>Matched: <span id="matched">0</span>/6</p>
-                <!-- <p>Attempts Left: <span id="attempts">12</span></p> -->
-            </div>
+                        </div>
 
             <div id="game-board">
                 <button class="card">?</button>

@@ -1,74 +1,121 @@
-#myVideo {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  min-width: 100%;
-  min-height: 100%;
-}
-.content {
-  position: fixed;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
-  color: #f1f1f1;
-  width: 100%;
-  padding: 20px;
+
+/* General page style */
+body {
+    color: #e8d8bc;
+    margin: 0;
+    font-family: "Cinzel", serif;
 }
 
-body{
-    /* I used AI to genarate the background image  */
-   background-image: url("./assets/Backgroundhomepage.png");
-    color:#e8d8bc ;
+.home-page {
+    background-image: url("./assets/Backgroundhomepage.png");
     background-position: center;
-    background-size:contain;
-    margin: 0px;
-    
-    /* background-repeat: no-repeat; */
-    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #101b25;
+    min-height: 100vh;
 }
+
+/* AI-generated background image for the game page */
+.game-page {
+    background-image: url("./assets/Backgroundhomepage.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #101b25;
+    min-height: 100vh;
+}
+
+/* Main title */
+h1 {
+    text-align: center;
+    font-family: "Cinzel", serif;
+    margin: 0;
+}
+
 h1 span {
-    font-family: "Cinzel",serif;
+    font-family: "Cinzel", serif;
     font-size: 50px;
-    font-weight:bold;
+    font-weight: bold;
     text-align: center;
-    color:#e8d0a6;
+    color: #e8d0a6;
+    margin: 0;
     display: block;
-    
-
 }
-h1{
+
+/* Header */
+header {
+    position: relative;
+}
+
+/* Center the home page header and button */
+.home-page header {
     text-align: center;
-    font-family: "Cinzel",serif;
+    padding-top: 15px;
 }
 
-nav  {
+/* Navigation */
+nav {
     display: flex;
     justify-content: center;
     gap: 30px;
-    margin-top: 20px; 
+    margin-top: 20px;
 }
 
- nav a {
+nav a {
     color: #e8d8bc;
     text-decoration: none;
     font-size: 18px;
-}  
-header{
-    position: relative;
 }
+
+/* How to Play button */
 #open-instructions {
-    position: absolute;
-    top: 20px;
-    right: 30px;
+    position: static;
+    display: inline-block;
+    background-color: rgba(16, 27, 37, 0.7);
+    color: #e8d8bc;
+    border: 1px solid #c6a46b;
+    border-radius: 5px;
+    padding: 8px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 12px;
 }
-p{
+
+#open-instructions:hover {
+    background-color: #752c35;
+}
+
+/* Paragraphs */
+p {
     font-size: 15px;
 }
 
+/* Main content */
 main {
     max-width: 750px;
     margin: 0 auto;
     padding: 20px;
 }
+
+/* Welcome, story, game and result sections */
+#welcome,
+#story,
+#game,
+#result {
+    background-color: rgba(16, 27, 37, 0.9);
+    border: 1px solid #c6a46b;
+    padding: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Section headings */
+h2 {
+    color: #c6a46b;
+    font-size: 35px;
+}
+
+/* Instructions dialog */
 #instructions {
     background-color: #e8d8bc;
     color: #101b25;
@@ -77,24 +124,11 @@ main {
     max-width: 550px;
     padding: 30px;
     text-align: center;
+    box-sizing: border-box;
 }
- #welcome, #story, #game, #result {
-    background-color: rgba(16, 27, 37, 0.9);
-    border: 1px solid #c6a46b;
-    padding:20px;
-    margin-bottom: 25px;
-    text-align: center;
-     /* font-family: "Oregano",serif;  */
-}
-
 
 #instructions h2 {
     color: #752c35;
-}
-
-h2 {
-    color: #c6a46b;
-    font-size: 35px;
 }
 
 #instructions ul {
@@ -105,7 +139,8 @@ h2 {
 #instructions::backdrop {
     background-color: rgba(0, 0, 0, 0.6);
 }
-/* css background design */
+
+/* Main buttons */
 .action-button {
     background-color: #752c35;
     color: #e8d8bc;
@@ -118,16 +153,18 @@ h2 {
     margin-top: 15px;
 }
 
-/* .start-btn:hover, #start-btn:hover, #restart-btn:hover, #play-again-btn:hover, #Restart:hover {
+.action-button:hover {
     background-color: #93404b;
-}  */
+}
 
+/* Game information */
 #game-info {
     display: flex;
     justify-content: center;
     gap: 30px;
 }
 
+/* Memory cards layout */
 #game-board {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -136,6 +173,7 @@ h2 {
     margin: 20px auto;
 }
 
+/* Memory cards */
 .card {
     background-color: #e8d8bc;
     color: #101b25;
@@ -145,17 +183,17 @@ h2 {
     cursor: pointer;
 }
 
+/* Card images */
+.card img {
+    max-width: 100%;
+    max-height: 90px;
+    object-fit: contain;
+}
+
+/* Game message */
 #message {
     text-align: center;
 }
 
 
-/* fonts : try them later for p 
-Jim Nightshade 
-Permanent Marker 
-Calligraffitti
-Oregano 
-Just Another Hand 
-*/
 
-/* adding video as background in html  */
