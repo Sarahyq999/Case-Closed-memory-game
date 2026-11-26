@@ -15,7 +15,7 @@ The game has 12 cards with 6 matching pairs. The player must find all 6 pairs be
 
 ## Getting Started
 
-Play the game:
+Play the game:https://sarahyq999.github.io/Case-Closed-memory-game/
 
 ### How to Play
 
